@@ -1,7 +1,7 @@
 <h1 align="center">Pool Orbit</h1>
 
 <p align="center">
-  <img src="assets/readme/emo.gif" alt="Pool Orbit gameplay" width="600">
+  <img src="assets/readme/demo.gif" alt="Pool Orbit gameplay" width="600">
 </p>
 
 <p align="center">
