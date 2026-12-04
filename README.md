@@ -18,7 +18,11 @@
 | `Space` | Swing the cue |
 | `R` | Restart after game over |
 
-## Run
+## Download
+
+[Download the latest release](https://github.com/cw-0/2dGame/releases/latest)
+
+## Build & Run
 
 From the project root:
 
