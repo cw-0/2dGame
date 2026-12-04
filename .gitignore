@@ -1,5 +1,6 @@
 ### CUSTOM ###
 scores.dat
+build/
 
 ### IntelliJ IDEA ###
 out/
