@@ -1,7 +1,7 @@
 ### CUSTOM ###
 scores.dat
 build/
-PoolOrbit/
+PoolOrbit*
 
 ### IntelliJ IDEA ###
 out/
